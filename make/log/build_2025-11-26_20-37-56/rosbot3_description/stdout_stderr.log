@@ -1,0 +1,21 @@
+-- Install configuration: ""
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/launch/
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/launch//display.launch
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/urdf/
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/urdf//ugv02.xacro
+-- Installing: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/urdf//rosbot3.xacro
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/ament_index/resource_index/package_run_dependencies/rosbot3_description
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/ament_index/resource_index/parent_prefix_path/rosbot3_description
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/environment/ament_prefix_path.sh
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/environment/path.sh
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/environment/path.dsv
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/local_setup.bash
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/local_setup.sh
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/local_setup.zsh
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/local_setup.dsv
+-- Installing: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/package.dsv
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/ament_index/resource_index/packages/rosbot3_description
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/cmake/rosbot3_descriptionConfig.cmake
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/cmake/rosbot3_descriptionConfig-version.cmake
+-- Up-to-date: /home/user/ROS2AMR/Robotica/rosbot3_simulation/make/install/rosbot3_description/share/rosbot3_description/package.xml

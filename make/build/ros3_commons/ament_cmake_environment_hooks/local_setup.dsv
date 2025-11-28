@@ -1,0 +1,2 @@
+source;share/ros3_commons/environment/ament_prefix_path.sh
+source;share/ros3_commons/environment/path.sh
