@@ -1,0 +1,16 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+
+# Editor files
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+
